@@ -1,7 +1,7 @@
 url: https://ozone.redacted.gg/api/health
-status: up
-code: 200
-responseTime: 845
-lastUpdated: 2026-12-07T14:47:31.409Z
+status: down
+code: 503
+responseTime: 853
+lastUpdated: 2026-12-07T14:56:47.559Z
 startTime: 2026-10-07T21:36:39.944Z
 generator: Upptime <https://github.com/upptime/upptime>
