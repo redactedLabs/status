@@ -1,7 +1,7 @@
 url: https://node1.redacted.money/private-api/hops/v1/health
-status: down
+status: up
 code: 200
-responseTime: 46
-lastUpdated: 2026-12-16T23:06:03.310Z
+responseTime: 48
+lastUpdated: 2026-12-17T02:24:28.904Z
 startTime: 2026-10-07T22:26:12.869Z
 generator: Upptime <https://github.com/upptime/upptime>
