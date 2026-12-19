@@ -1,7 +1,7 @@
 url: https://api.redacted.money/thorchain/lastblock
-status: up
+status: degraded
 code: 200
-responseTime: 153
-lastUpdated: 2026-12-18T23:06:22.709Z
+responseTime: 10702
+lastUpdated: 2026-12-19T07:22:25.505Z
 startTime: 2026-10-07T21:36:43.885Z
 generator: Upptime <https://github.com/upptime/upptime>
