@@ -25,15 +25,15 @@
     "url": "https://node1.redacted.money/private-api/hops/v1/health",
     "icon": "https://icons.duckduckgo.com/ip3/node1.redacted.money.ico",
     "slug": "node",
-    "status": "up",
-    "uptime": "53.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "85.50%",
-    "uptimeMonth": "25.14%",
-    "uptimeYear": "53.37%",
+    "status": "down",
+    "uptime": "53.38%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "85.49%",
+    "uptimeMonth": "25.20%",
+    "uptimeYear": "53.38%",
     "time": 121,
-    "timeDay": 68,
-    "timeWeek": 70,
+    "timeDay": 76,
+    "timeWeek": 71,
     "timeMonth": 90,
     "timeYear": 121,
     "dailyMinutesDown": {
@@ -77,7 +77,8 @@
       "2026-11-16": 1440,
       "2026-11-15": 1222,
       "2026-12-17": 145,
-      "2026-12-16": 1318
+      "2026-12-16": 1318,
+      "2026-12-20": 0
     }
   },
   {
